@@ -1,10 +1,13 @@
 :root {
-    --vinil-primary: #e67e22;
-    --vinil-primary-hover: #d35400;
-    --vinil-dark: #0b0b0b;
-    --vinil-card: #161616;
-    --primary: #e67e22;
-    --bs-secondary-rgb: 176, 176, 176;
+    --vinil-primary: #4b4fe0;
+    --vinil-primary-hover: #36399c;
+    --vinil-dark: #07070a;
+    --vinil-card: #12131c;
+    --vinil-border: #23253b;
+    --primary: #4b4fe0;
+    --bs-primary: #4b4fe0;
+    --bs-primary-rgb: 75, 79, 224;
+    --bs-secondary-rgb: 176, 179, 198;
 }
 
 body {
@@ -15,7 +18,6 @@ body {
     flex-direction: column;
 }
 
-/* Fuerza la navbar dentro del flujo normal para que nunca tape el contenido */
 .navbar,
 .navbar-zogo {
     position: sticky !important;
@@ -24,24 +26,22 @@ body {
     width: 100% !important;
     margin-bottom: 0 !important;
     z-index: 1030 !important;
-    background-color: #080808 !important;
-    border-bottom: 1px solid #222222;
+    background-color: #050508 !important;
+    border-bottom: 1px solid var(--vinil-border);
 }
 
-/* Espacio visible entre el header y el contenido de cada página */
 main.contenido-principal {
     flex: 1;
     padding-top: 2.5rem !important;
     padding-bottom: 2.5rem !important;
 }
 
-/* Identidad Zogovinl sobre clases de Poseify */
 .text-primary {
     color: var(--vinil-primary) !important;
 }
 
 .text-secondary {
-    color: #b0b0b0 !important;
+    color: #b0b3c6 !important;
 }
 
 .bg-primary {
@@ -66,7 +66,7 @@ main.contenido-principal {
 }
 
 .btn-outline-primary {
-    color: var(--vinil-primary);
+    color: #7b7ff2;
     border-color: var(--vinil-primary);
 }
 
@@ -81,10 +81,9 @@ main.contenido-principal {
     color: var(--vinil-primary);
 }
 
-/* Tarjetas del catálogo y formularios */
 .card-disco {
     background-color: var(--vinil-card);
-    border: 1px solid #262626;
+    border: 1px solid var(--vinil-border);
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
@@ -93,13 +92,12 @@ main.contenido-principal {
     border-color: var(--vinil-primary);
 }
 
-/* Footer con textura del template */
 .footer-vinil {
-    background: linear-gradient(rgba(8, 8, 8, 0.92), rgba(8, 8, 8, 0.96)), url('../../img/footer-bg.png') center center no-repeat;
+    background: linear-gradient(rgba(5, 5, 8, 0.92), rgba(5, 5, 8, 0.97)), url('../../img/footer-bg.png') center center no-repeat;
     background-size: cover;
-    border-top: 1px solid #222222;
+    border-top: 1px solid var(--vinil-border);
 }
-/* Carrusel principal de index.php */
+
 .hero-carousel-wrap {
     margin-top: -2.5rem;
 }
@@ -111,31 +109,31 @@ main.contenido-principal {
     justify-content: center;
     background-size: cover;
     background-position: center;
-    background-color: #111111;
-    border-bottom: 1px solid #222222;
+    background-color: #0d0e17;
+    border-bottom: 1px solid var(--vinil-border);
 }
 
 .hero-slide-1 {
-    background-image: linear-gradient(135deg, rgba(11, 11, 11, 0.82), rgba(230, 126, 34, 0.16)), url('../../img/carousel-1.jpg');
+    background-image: linear-gradient(135deg, rgba(7, 7, 10, 0.84), rgba(75, 79, 224, 0.22)), url('../../img/carousel-1.jpg');
 }
 
 .hero-slide-2 {
-    background-image: linear-gradient(135deg, rgba(11, 11, 11, 0.85), rgba(230, 126, 34, 0.14)), url('../../img/carousel-2.jpg');
+    background-image: linear-gradient(135deg, rgba(7, 7, 10, 0.86), rgba(54, 57, 156, 0.22)), url('../../img/carousel-2.jpg');
 }
-/* Portadas cuadradas y muestra de color del vinilo */
+
 .portada-catalogo {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    background-color: #0f0f0f;
+    background-color: #0d0e17;
 }
 
 .portada-detalle {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    background-color: #0f0f0f;
-    border: 1px solid #262626;
+    background-color: #0d0e17;
+    border: 1px solid var(--vinil-border);
 }
 
 .color-vinil-dot {

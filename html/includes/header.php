@@ -57,8 +57,9 @@ if (isset($_SESSION['id_user'])) {
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark navbar-zogo px-4 px-lg-5 py-3">
         <a href="index.php" class="navbar-brand d-flex align-items-center">
+            <img src="assets/img/Logo.png" alt="Zogovinl" class="me-2" style="height: 45px; width: auto; object-fit: contain;">
             <h2 class="mb-0 text-uppercase text-white">
-                <i class="bi bi-vinyl-fill text-primary me-2"></i>Zogo<span class="text-primary">vinl</span>
+                Zogo<span class="text-primary">vinl</span>
             </h2>
         </a>
         <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">

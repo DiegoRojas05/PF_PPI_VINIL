@@ -4,9 +4,12 @@
         <div class="container py-3">
             <div class="row g-4 justify-content-between align-items-center">
                 <div class="col-md-6">
-                    <h4 class="text-uppercase text-white mb-2">
-                        <i class="bi bi-vinyl-fill text-primary me-2"></i>Zogo<span class="text-primary">vinl</span>
-                    </h4>
+                   <div class="d-flex align-items-center mb-2">
+                        <img src="assets/img/Logo.png" alt="Zogovinl" class="me-2" style="height: 36px; width: auto; object-fit: contain;">
+                        <h4 class="text-uppercase text-white mb-0">
+                            Zogo<span class="text-primary">vinl</span>
+                        </h4>
+                    </div>
                     <p class="text-secondary mb-0">
                         Ediciones en vinilo de Rock en Español.
                 </div>
