@@ -4,16 +4,44 @@
     --vinil-dark: #0b0b0b;
     --vinil-card: #161616;
     --primary: #e67e22;
+    --bs-secondary-rgb: 176, 176, 176;
 }
 
 body {
     background-color: var(--vinil-dark);
     color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fuerza la navbar dentro del flujo normal para que nunca tape el contenido */
+.navbar,
+.navbar-zogo {
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    z-index: 1030 !important;
+    background-color: #080808 !important;
+    border-bottom: 1px solid #222222;
+}
+
+/* Espacio visible entre el header y el contenido de cada página */
+main.contenido-principal {
+    flex: 1;
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
 }
 
 /* Identidad Zogovinl sobre clases de Poseify */
 .text-primary {
     color: var(--vinil-primary) !important;
+}
+
+.text-secondary {
+    color: #b0b0b0 !important;
 }
 
 .bg-primary {
@@ -48,17 +76,12 @@ body {
     color: #ffffff;
 }
 
-/* Navbar */
-.navbar.bg-dark {
-    background-color: #080808 !important;
-    border-bottom: 1px solid #222222;
-}
-
 .navbar-dark .navbar-nav .nav-link:hover,
 .navbar-dark .navbar-nav .nav-link.active {
     color: var(--vinil-primary);
 }
 
+/* Tarjetas del catálogo y formularios */
 .card-disco {
     background-color: var(--vinil-card);
     border: 1px solid #262626;
@@ -75,4 +98,51 @@ body {
     background: linear-gradient(rgba(8, 8, 8, 0.92), rgba(8, 8, 8, 0.96)), url('../../img/footer-bg.png') center center no-repeat;
     background-size: cover;
     border-top: 1px solid #222222;
+}
+/* Carrusel principal de index.php */
+.hero-carousel-wrap {
+    margin-top: -2.5rem;
+}
+
+.hero-slide {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-color: #111111;
+    border-bottom: 1px solid #222222;
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(135deg, rgba(11, 11, 11, 0.82), rgba(230, 126, 34, 0.16)), url('../../img/carousel-1.jpg');
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(135deg, rgba(11, 11, 11, 0.85), rgba(230, 126, 34, 0.14)), url('../../img/carousel-2.jpg');
+}
+/* Portadas cuadradas y muestra de color del vinilo */
+.portada-catalogo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: #0f0f0f;
+}
+
+.portada-detalle {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: #0f0f0f;
+    border: 1px solid #262626;
+}
+
+.color-vinil-dot {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    vertical-align: middle;
 }
